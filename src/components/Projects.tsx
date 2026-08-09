@@ -68,13 +68,13 @@ export const Projects = () => {
                 {/* Visual Preview Image */}
                 <div className="w-full aspect-video bg-light-grey rounded-lg mb-8 overflow-hidden shadow-inner border border-black/5">
                   <img 
-                    src={activeData.id === '01' ? '/mediscan.png' : '/raksha.jpeg'} 
+                    src={activeData.image || ''} 
                     alt={`${activeData.title} Preview`}
                     className="w-full h-full object-cover object-top"
                     onError={(e) => {
                       // Fallback if image isn't placed yet
                       (e.target as HTMLImageElement).style.display = 'none';
-                      (e.target as HTMLImageElement).parentElement!.innerHTML = `<div class="w-full h-full flex items-center justify-center bg-light-grey"><p class="text-text-primary/40 font-bold uppercase tracking-widest text-xl">Place ${activeData.id === '01' ? 'mediscan.png' : 'raksha.jpeg'} in public folder</p></div>`;
+                      (e.target as HTMLImageElement).parentElement!.innerHTML = `<div class="w-full h-full flex items-center justify-center bg-light-grey"><p class="text-text-primary/40 font-bold uppercase tracking-widest text-xl text-center px-4">Place ${activeData.image} in public folder</p></div>`;
                     }}
                   />
                 </div>

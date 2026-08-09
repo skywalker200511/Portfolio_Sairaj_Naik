@@ -72,6 +72,7 @@ export const profile = {
       title: "MEDISCAN",
       category: "MEDICINE IDENTIFICATION / SOFTWARE",
       description: "Mediscan is an application designed to scan and identify medicines and provide useful information about them. The application focuses on providing information such as medicine identification, uses, effects, side effects, and dosage information.",
+      image: "/mediscan.png",
       features: [
         "Medicine identification",
         "Uses",
@@ -88,6 +89,7 @@ export const profile = {
       title: "RAKSHA PLUS",
       category: "WOMEN'S SAFETY / REAL-TIME APPLICATION",
       description: "Raksha Plus is a women's safety application focused on real-time location tracking, live alerts and emergency assistance.",
+      image: "/raksha.jpeg",
       features: [
         "Live location tracking",
         "Live safety alerts",
@@ -96,6 +98,26 @@ export const profile = {
         "Emergency location sharing"
       ],
       technologies: ["TECH STACK — TO BE UPDATED"],
+      link: "#"
+    },
+    {
+      id: "03",
+      title: "SHOP+",
+      category: "SMART CRM / AI POWERED",
+      description: "A smart CRM application that assists administrators in summarizing and managing complaints efficiently. Includes distinct customer and admin modules with secure authentication.",
+      image: "/shop_plus.png",
+      features: [
+        "Secure authentication (Customer vs Admin)",
+        "Quick complaint submission with unique ticket IDs",
+        "Photo and file attachments",
+        "Ticket status & priority selection",
+        "E-commerce specific issue types",
+        "Admin dashboard with sortable data tables",
+        "Admin controls to update or delete tickets",
+        "Real-time AI auto-fill suggestions",
+        "Batch AI analysis for multiple tickets"
+      ],
+      technologies: ["Live database", "Cloud storage", "AI APIs"],
       link: "#"
     }
   ],
