@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark: #0a0a0a;
+  --color-charcoal: #1c1c1c;
+  --color-dark-grey: #2d2d2d;
+  --color-light-grey: #e5e5e5;
+  --color-off-white: #f5f5f5;
+  --color-accent-red: #e90616;
+  --color-bmw-light-blue: #0066b2;
+  --color-bmw-dark-blue: #111836;
+  --color-bmw-red: #e90616;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+:root {
+  --accent: var(--color-bmw-red);
+  --bg-primary: #ffffff;
+  --text-primary: #111111;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Lenis recommended css */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Custom Scrollbar for better aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-light-grey);
+}
+
+/* Custom utilities */
+@layer utilities {
+  .text-outline {
+    -webkit-text-stroke: 1px var(--color-light-grey);
+    color: transparent;
+  }
+  
+  .bmw-gradient-border {
+    border-image: linear-gradient(to right, var(--color-bmw-light-blue), var(--color-bmw-dark-blue), var(--color-bmw-red)) 1;
+  }
+  
+  .bmw-gradient-bg {
+    background: linear-gradient(to right, var(--color-bmw-light-blue), var(--color-bmw-dark-blue), var(--color-bmw-red));
+  }
+
+  .bmw-container-border {
+    border: 1px solid var(--color-light-grey);
+    box-shadow: 4px 4px 0px 0px var(--color-bmw-light-blue);
+    transition: all 0.3s ease;
+  }
+
+  .bmw-container-border:hover {
+    box-shadow: 6px 6px 0px 0px var(--color-bmw-red);
+    transform: translate(-2px, -2px);
+  }
+}
+
+/* Performant Animated Background */
+.animated-bg-grid {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200vw;
+  height: 200vh;
+  background-image: 
+    linear-gradient(to right, var(--color-light-grey) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-light-grey) 1px, transparent 1px);
+  background-size: 50px 50px;
+  opacity: 0.7;
+  z-index: -1;
+  pointer-events: none;
+  animation: moveGrid 20s linear infinite;
+  transform: translateZ(0); /* Hardware acceleration */
+  will-change: transform;
+}
+
+@keyframes moveGrid {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50px, -50px, 0); }
+}
