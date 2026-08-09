@@ -33,9 +33,9 @@ export const About = () => {
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            className="text-4xl md:text-5xl font-bold tracking-tight"
+            className="text-4xl md:text-5xl font-bold mb-6 tracking-tight border-l-4 border-[var(--color-bmw-dark-blue)] pl-4 bmw-gradient-border"
           >
-            WHO I AM
+            ABOUT ME
           </motion.h2>
         </div>
 
