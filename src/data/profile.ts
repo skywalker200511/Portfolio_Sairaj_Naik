@@ -82,7 +82,7 @@ export const profile = {
       ],
       technologies: ["TECH STACK — TO BE UPDATED"],
       disclaimer: "Information provided by the application should not replace professional medical advice.",
-      link: "#"
+      link: "https://mediscan-v1-ai.vercel.app/"
     },
     {
       id: "02",
@@ -98,7 +98,7 @@ export const profile = {
         "Emergency location sharing"
       ],
       technologies: ["TECH STACK — TO BE UPDATED"],
-      link: "#"
+      link: "https://skywalker200511.github.io/Raksha-plus/"
     },
     {
       id: "03",
@@ -118,7 +118,7 @@ export const profile = {
         "Batch AI analysis for multiple tickets"
       ],
       technologies: ["Live database", "Cloud storage", "AI APIs"],
-      link: "#"
+      link: "https://shop-plus-dusky.vercel.app/"
     }
   ],
 
